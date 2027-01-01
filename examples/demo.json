@@ -1,0 +1,13 @@
+{
+  "checks": {
+    "matrix": [true, false, false, false, false, true, true, true],
+    "calls": [false, false, null, true],
+    "backups": [false, false, false, true],
+    "site": [true, null]
+  },
+  "calls": [
+    {"audio": 95, "video": 0},
+    {"audio": 120, "video": 380},
+    {"audio": null, "video": null}
+  ]
+}
